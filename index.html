@@ -11,6 +11,33 @@
       http-equiv="X-Content-Security-Policy"
       content="default-src 'self'; script-src 'self'"
     />
+    <!-- Fixed-size renderer to match the fixed window from main process -->
+    <meta name="viewport" content="width=338, height=600, initial-scale=1" />
+    <style>
+      /* Enforce the fixed content size so the renderer doesn't scroll */
+      html, body {
+        width: 338px;
+        height: 600px;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        user-select: none;
+        -webkit-user-select: none;
+        background: #fff;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      }
+      /* Small layout helper to center the demo content */
+      .root {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        padding: 12px;
+      }
+    </style>
     <title>Hello from Electron renderer!</title>
   </head>
   <body>
