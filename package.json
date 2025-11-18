@@ -1,0 +1,16 @@
+{
+  "name": "secretary",
+  "version": "1.0.0",
+  "description": "Electron webapp for animated notifications",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^39.2.2"
+  }
+}
