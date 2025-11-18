@@ -1,5 +1,7 @@
 Secretary
 This is an animated reminder app, cross platform
+Tools:
+- Electron
 Features:
 - Reminder Based on baked in time (want to use API for calendar apps)
 - Using SillyTavern to get custom responces
